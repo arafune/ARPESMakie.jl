@@ -2,7 +2,7 @@
 
 julia_version = "1.12.7"
 manifest_format = "2.0"
-project_hash = "77c5717c51f35ff539602d91ed723ebd48ce4c0a"
+project_hash = "6c1fd6155f9ae69db3245289c4c50ff99d3ecbf5"
 
 [[deps.ARPES]]
 deps = ["Dates", "DimensionalData", "Interfaces", "Interpolations", "LinearAlgebra", "LowLevelParticleFilters", "Statistics", "StringEncodings"]
@@ -378,9 +378,9 @@ version = "0.1.0+0"
 
 [[deps.Coverage]]
 deps = ["ArgParse", "Artifacts", "CoverageTools", "Downloads", "HTTP", "JSON", "LibGit2", "MbedTLS", "SHA", "Scratch"]
-git-tree-sha1 = "58faf15078acd58004eca9781263752bd3031b91"
+git-tree-sha1 = "831cb55bd074ef8987e2a558ee03ac430a8b5f19"
 uuid = "a2441757-f6aa-5fb2-8edb-039e3f45d037"
-version = "1.8.2"
+version = "1.9.0"
 
 [[deps.CoverageTools]]
 deps = ["JuliaSyntax", "TOML"]
