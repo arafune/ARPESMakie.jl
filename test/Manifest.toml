@@ -2,7 +2,7 @@
 
 julia_version = "1.12.7"
 manifest_format = "2.0"
-project_hash = "f5c0554d8afcb5cb050fe24481f2ccb3e2107ce4"
+project_hash = "77c5717c51f35ff539602d91ed723ebd48ce4c0a"
 
 [[deps.ARPES]]
 deps = ["Dates", "DimensionalData", "Interfaces", "Interpolations", "LinearAlgebra", "LowLevelParticleFilters", "Statistics", "StringEncodings"]
